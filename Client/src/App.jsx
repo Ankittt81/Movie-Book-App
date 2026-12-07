@@ -9,6 +9,7 @@ import BookShow from "./Pages/BookShow";
 import User from "./Pages/User";
 import Partner from "./Pages/Partner";
 import Admin from "./Pages/Admin";
+import ChatWidget from "./components/ChatWidget";
 
 const protectedPage = (page, roles) => (
   <ProtectedRoute roles={roles}>{page}</ProtectedRoute>
@@ -27,7 +28,9 @@ function App() {
         <Route path="/partner" element={protectedPage(<Partner />, ["PARTNER"])} />
         <Route path="/admin" element={protectedPage(<Admin />, ["ADMIN"])} />
         <Route path="*" element={<Navigate to="/" />} />
+        
       </Routes>
+      <ChatWidget/>
     </BrowserRouter>
   );
 }

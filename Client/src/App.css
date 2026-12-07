@@ -437,3 +437,54 @@ button.seat.booked {
   display: block;
   font-size: 11px;
 }
+
+/* ---------- Chat widget ---------- */
+.ant-drawer-content-wrapper {
+  max-width: 100vw;
+}
+.chat-box {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 10px;
+}
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-right: 4px;
+}
+.chat-bubble {
+  max-width: 85%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.4;
+}
+.chat-bubble.user {
+  align-self: flex-end;
+  background: #1890ff;
+  color: #fff;
+}
+.chat-bubble.assistant {
+  align-self: flex-start;
+  background: #f0f0f0;
+}
+.chat-bubble.error {
+  align-self: flex-start;
+  background: #fff1f0;
+  color: #cf1322;
+}
+.chat-suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.chat-input {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
